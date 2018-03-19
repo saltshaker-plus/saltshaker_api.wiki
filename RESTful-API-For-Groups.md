@@ -20,7 +20,7 @@ Content-Type: application/json
     }
 }
 ```
-###### 获取指定产品的组信息
+###### 获取指定产品的组列表
 
 ```
 Request
