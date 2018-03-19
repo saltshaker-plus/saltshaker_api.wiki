@@ -39,8 +39,51 @@ POST /saltshaker/api/v1.0/role
 ```
 POST Body
 {
-	"name":"产品线管理员",
-	"description": "管理产品线"
+     "name":"产品线管理员",
+     "description": "管理产品线"
+}
+```
+
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "status": true,
+    "message": ""
+}
+```
+###### 删除角色
+
+```
+Request
+DELETE /saltshaker/api/v1.0/role/r-555682bc2b1911e886cb000c298454d8
+
+```
+
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "status": true,
+    "message": ""
+}
+```
+###### 修改角色
+
+```
+Request
+PUT /saltshaker/api/v1.0/role/r-3814995e28db11e8a7e3000c298454d8
+
+```
+```
+PUT Body
+{
+     "name":"产品线管理员",
+     "description": "管理产品线"
 }
 ```
 ```
