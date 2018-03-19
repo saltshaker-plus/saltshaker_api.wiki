@@ -18,7 +18,7 @@ Content-Type: application/json
     }
 }
 ```
-###### 获取用户信息
+###### 获取用户列表
 
 ```
 Request
