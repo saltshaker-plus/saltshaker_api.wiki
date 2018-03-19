@@ -14,6 +14,19 @@ Content-Type: application/json
 {
     "user": {
         "id": "u-3d48618a283111e8a7e3000c298454d8",
+        "acl": [
+            "a-977a2b3a2b2d11e886cb000c298454d8"
+        ],
+        "role": [
+            "r-4f24769c28c611e8a7e3000c298454d8"
+        ],
+        "groups": [
+            "g-60e2f3f22b1b11e886cb000c298454d8",
+            "g-60e2f3f22b1b11e886cb000c298454d8"
+        ],
+        "product": [
+            "p-bbfc8b5221d611e894b0000c298454d8"
+        ],
         "username": "salt"
     }
 }
@@ -36,11 +49,38 @@ Content-Type: application/json
         "user": [
             {
                 "id": "u-3d48618a283111e8a7e3000c298454d8",
+                "acl": [
+                    "a-977a2b3a2b2d11e886cb000c298454d8"
+                ],
+                "role": [
+                    "r-4f24769c28c611e8a7e3000c298454d8"
+                ],
+                "groups": [
+                    "g-60e2f3f22b1b11e886cb000c298454d8",
+                    "g-60e2f3f22b1b11e886cb000c298454d8"
+                ],
+                "product": [
+                    "p-bbfc8b5221d611e894b0000c298454d8"
+                ],
                 "username": "salt"
             },
             {
-                "id": "u-b0175be62b1d11e886cb000c298454d8",
-                "username": "salt1"
+                "id": "u-d5cce6862b3f11e886cb000c298454d8",
+                "acl": [
+                    "a-977a2b3a2b2d11e886cb000c298454d8"
+                ],
+                "role": [
+                    "r-4f24769c28c611e8a7e3000c298454d8",
+                    "r-hf24769c28c611e8a7e3000c298454d8"
+                ],
+                "groups": [
+                    "g-60e2f3f22b1b11e886cb000c298454d8",
+                    "g-60e2f3f22b1b11e886cb000c298454d8"
+                ],
+                "product": [
+                    "p-bbfc8b5221d611e894b0000c298454d8"
+                ],
+                "username": "admin"
             }
         ]
     }
