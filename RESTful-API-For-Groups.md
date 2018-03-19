@@ -1,3 +1,25 @@
+###### 获取指定组信息
+
+```
+Request
+GET /saltshaker/api/v1.0/groups/g-5a461050290a11e8a7e3000c298454d8
+
+```
+
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "groups": {
+        "id": "g-5a461050290a11e8a7e3000c298454d8",
+        "name": "test",
+        "product_id": "p-bbfc8b5221d611e894b0000c298454d8",
+        "description": ""
+    }
+}
+```
 ###### 获取指定产品的组信息
 
 ```
@@ -25,7 +47,7 @@ Content-Type: application/json
 }
 ```
 
-###### 添加角色
+###### 添加组
 
 ```
 Request
@@ -50,7 +72,7 @@ Content-Type: application/json
     "message": ""
 }
 ```
-###### 删除角色
+###### 删除组
 
 ```
 Request
@@ -68,7 +90,7 @@ Content-Type: application/json
     "message": ""
 }
 ```
-###### 修改角色
+###### 修改组
 
 ```
 Request
