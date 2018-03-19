@@ -1,3 +1,24 @@
+###### 获取指定角色信息
+
+```
+Request
+GET /saltshaker/api/v1.0/role/r-4f24769c28c611e8a7e3000c298454d8
+
+```
+
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "role": {
+        "id": "r-4f24769c28c611e8a7e3000c298454d8",
+        "name": "超级管理员",
+        "description": "所有权限"
+    }
+}
+```
 ###### 获取角色信息
 
 ```
