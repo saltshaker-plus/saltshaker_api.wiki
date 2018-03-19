@@ -1,3 +1,23 @@
+###### 获取指定用户信息
+
+```
+Request
+GET /saltshaker/api/v1.0/user/u-3d48618a283111e8a7e3000c298454d8
+
+```
+
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "user": {
+        "id": "u-3d48618a283111e8a7e3000c298454d8",
+        "username": "salt"
+    }
+}
+```
 ###### 获取用户信息
 
 ```
