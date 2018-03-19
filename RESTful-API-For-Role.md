@@ -19,7 +19,7 @@ Content-Type: application/json
     }
 }
 ```
-###### 获取角色信息
+###### 获取角色列表
 
 ```
 Request
