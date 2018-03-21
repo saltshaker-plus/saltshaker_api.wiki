@@ -91,7 +91,7 @@ Content-Type: application/json
 
 ```
 Request
-POST /saltshaker/api/v1.0/role
+POST /saltshaker/api/v1.0/user
 
 ```
 ```
