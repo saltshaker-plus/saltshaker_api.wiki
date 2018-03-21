@@ -45,7 +45,7 @@ Content-Type: application/json
 }
 ```
 
-###### 接受key
+###### 接受指定产品key
 
 ```
 Request
@@ -69,7 +69,7 @@ Content-Type: application/json
     "message": ""
 }
 ```
-###### 删除key
+###### 删除指定产品key
 
 ```
 Request
@@ -93,7 +93,7 @@ Content-Type: application/json
     "message": ""
 }
 ```
-###### 拒绝key
+###### 拒绝指定产品key
 
 ```
 Request
