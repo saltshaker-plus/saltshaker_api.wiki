@@ -40,7 +40,7 @@ Content-Type: application/json
     }
 }
 ```
-###### 获取指定job的信息
+###### 获取指定Job的信息
 
 ```
 Request
@@ -58,7 +58,7 @@ Content-Type: application/json
 }
 ```
 
-###### 获取指定产品的激活job
+###### 获取指定产品激活的Job
 
 ```
 Request
@@ -90,12 +90,11 @@ Content-Type: application/json
     }
 }
 ```
-###### 删除ACL
+###### 杀死激活的Job
 
 ```
 Request
-DELETE /saltshaker/api/v1.0/acl/a-4d1e3d2c2b2a11e886cb000c298454d8
-
+DELETE /saltshaker/api/v1.0/job/manager?action=kill&jid=20180322183450546428&product_id=p-c5008b0421d611e894b0000c298454d8
 ```
 
 ```
@@ -105,32 +104,6 @@ Content-Type: application/json
 
 {
     "status": true,
-    "message": ""
-}
-```
-###### 修改ACL
-
-```
-Request
-PUT /saltshaker/api/v1.0/acl/a-977a2b3a2b2d11e886cb000c298454d8
-
-```
-```
-PUT Body
-{
-        "id": "a-977a2b3a2b2d11e886cb000c298454d8",
-        "deny": "rm -rf *;'rm -rf /",
-        "name": "safe",
-        "description": "不允许使用rm相关命令"
-}
-```
-```
-Response
-HTTP/1.1 200 OK
-Content-Type: application/json
-
-{
-    "status": true,
-    "message": ""
+    "message": "echo:\n    Signal 9 sent to job 20180322183450546428 at pid 83218\n"
 }
 ```
