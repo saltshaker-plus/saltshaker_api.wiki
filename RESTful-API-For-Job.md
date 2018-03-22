@@ -58,21 +58,12 @@ Content-Type: application/json
 }
 ```
 
-###### 添加ACL
+###### 获取指定产品的激活job
 
 ```
 Request
-POST /saltshaker/api/v1.0/acl
+GET /saltshaker/api/v1.0/job/manager?product_id=p-c5008b0421d611e894b0000c298454d8
 
-```
-```
-POST Body
-{
-	"name":"denger",
-	"allow": "*",
-	"deny":"",
-	"description":"任何命名"
-}
 ```
 
 ```
@@ -81,8 +72,22 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "status": true,
-    "message": ""
+    "20180322175136197252": {
+        "Function": "cmd.run",
+        "Returned": [],
+        "Target-type": "glob",
+        "Running": [
+            {
+                "echo": 68610
+            }
+        ],
+        "User": "root",
+        "StartTime": "2018, Mar 22 17:51:36.197252",
+        "Arguments": [
+            "ping www.baidu.com"
+        ],
+        "Target": "echo"
+    }
 }
 ```
 ###### 删除ACL
