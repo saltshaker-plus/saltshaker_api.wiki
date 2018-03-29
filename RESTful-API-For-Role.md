@@ -15,7 +15,8 @@ Content-Type: application/json
     "role": {
         "id": "r-4f24769c28c611e8a7e3000c298454d8",
         "name": "超级管理员",
-        "description": "所有权限"
+        "description": "所有权限",
+        "tag": 0
     }
 }
 ```
@@ -38,12 +39,14 @@ Content-Type: application/json
             {
                 "id": "r-4f24769c28c611e8a7e3000c298454d8",
                 "name": "超级管理员",
-                "description": "所有权限"
+                "description": "所有权限",
+                "tag": 0
             },
             {
                 "id": "r-3d13ab3028cb11e8a7e3000c298454d8",
                 "name": "产品线管理员",
-                "description": "管理产品线"
+                "description": "管理产品线",
+                "tag": 1
             }
         ]
     }
