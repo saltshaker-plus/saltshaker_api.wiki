@@ -140,8 +140,12 @@ PUT /saltshaker/api/v1.0/user/u-feef9dfc28e611e8a7e3000c298454d8
 ```
 PUT Body
 {
-	"username": "salt1",
-	"password": "salt"
+       "acl": ["a-897e48cc31b811e8ab56000c298454d8"],
+       "role": ["r-35d85a1a333311e8aa5f000c298454d8"],
+       "groups": ["g-142120c8323411e8ab56000c298454d8","g-191b9cc0323411e8ab56000c298454d8"],
+       "product": [],
+       "username": "admin",
+       "password": ""
 }
 ```
 ```
