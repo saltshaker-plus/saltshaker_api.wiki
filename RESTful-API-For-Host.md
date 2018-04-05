@@ -56,18 +56,19 @@ Content-Type: application/json
 }
 ```
 
-###### 添加组
+###### 添加主机  说明：主机不能直接添加，能添加的主机是与key里面的数据对比的，添加key中存在而主机中不存在的缺失数据
 
 ```
 Request
-POST /saltshaker/api/v1.0/groups
+POST /saltshaker/api/v1.0/host
 
 ```
 ```
 POST Body
 {
-	"name": "test01",
-	"product_id": "p-bbfc8b5221d611e894b0000c298454d8"
+      "tag": "ok",
+      "minion_id": "100.11.1.10",
+      "product_id": "p-b4aaef1e322611e8ab56000c298454d8"
 }
 ```
 
@@ -110,8 +111,8 @@ PUT Body
 {
     "tag": "error",
     "group_id": ["g-142120c8323411e8ab56000c298454d8","g-191b9cc0323411e8ab56000c298454d8"],
-    "product_id":"p-b4aaef1e322611e8ab56000c298454d8"
-
+    "product_id":"p-b4aaef1e322611e8ab56000c298454d8"，
+    "minion_id":"10.10.10.1"
 }
 ```
 ```
