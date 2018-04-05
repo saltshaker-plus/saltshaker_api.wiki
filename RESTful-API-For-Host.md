@@ -99,7 +99,7 @@ Content-Type: application/json
     "message": ""
 }
 ```
-###### 修改组
+###### 修改主机
 
 ```
 Request
@@ -108,8 +108,10 @@ PUT /saltshaker/api/v1.0/groups/g-42fcb22e28fa11e8a7e3000c298454d8
 ```
 PUT Body
 {
-	"name": "test01",
-	"product_id": "p-bbfc8b5221d611e894b0000c298454d8"
+    "tag": "error",
+    "group_id": ["g-142120c8323411e8ab56000c298454d8","g-191b9cc0323411e8ab56000c298454d8"],
+    "product_id":"p-b4aaef1e322611e8ab56000c298454d8"
+
 }
 ```
 ```
