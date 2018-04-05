@@ -81,11 +81,11 @@ Content-Type: application/json
     "message": ""
 }
 ```
-###### 删除组
+###### 删除主机 说明：主机不能直接删除，能删除的主机是与key里面的数据对比的，删除key中不存在而主机中存在的脏数据
 
 ```
 Request
-DELETE /saltshaker/api/v1.0/groups/g-42fcb22e28fa11e8a7e3000c298454d8
+DELETE /saltshaker/api/v1.0/host/h-dcf2af4d389411e881ef000c298454d8
 
 ```
 
