@@ -28,7 +28,9 @@ Content-Type: application/json
             "p-bbfc8b5221d611e894b0000c298454d8"
         ],
         "username": "salt"
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取用户列表
@@ -83,7 +85,9 @@ Content-Type: application/json
                 "username": "admin"
             }
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 
