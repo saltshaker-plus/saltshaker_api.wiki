@@ -448,6 +448,8 @@ Content-Type: application/json
         "Requests": -1,
         "Work Time": -1,
         "Write Throughput": -1
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
