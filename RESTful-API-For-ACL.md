@@ -18,7 +18,9 @@ Content-Type: application/json
         "name": "safe",
         "allow": "",
         "description": "不允许使用rm相关命令"
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取ACL列表
@@ -52,7 +54,9 @@ Content-Type: application/json
                 "description": "任何命名"
             }
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 
