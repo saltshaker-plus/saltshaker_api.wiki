@@ -15,7 +15,9 @@ Content-Type: application/json
     "down": [],
     "up": [
         "echo"
-    ]
+    ],
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取指定产品key状态
@@ -41,7 +43,9 @@ Content-Type: application/json
     ],
     "minions": [
         "echo"
-    ]
+    ],
+    "status": true,
+    "message": ""
 }
 ```
 
@@ -364,7 +368,9 @@ Content-Type: application/json
         "path": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
         "machine_id": "612de665ab1a4713a845325b46b41968",
         "os": "Ubuntu"
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取指定产品下minion 指定 grains item
@@ -394,6 +400,8 @@ Content-Type: application/json
             "/usr/lib/python2.7/dist-packages",
             "/usr/local/lib/python2.7/dist-packages/gitdb/ext/smmap"
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
