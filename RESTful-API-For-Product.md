@@ -19,7 +19,9 @@ Content-Type: application/json
         "salt_master_url": "http://10.10.10.10:8000",
         "salt_master_user": "salt",
         "salt_master_password": "salt"
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取产品列表
@@ -73,7 +75,9 @@ Content-Type: application/json
                 "salt_master_password": "saltshaker"
             }
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 
