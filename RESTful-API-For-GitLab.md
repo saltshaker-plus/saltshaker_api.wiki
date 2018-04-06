@@ -17,7 +17,9 @@ Content-Type: application/json
             "dev",
             "master"
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取指定产品GitLab项目文件及目录 path为目录结构如： a/b/c ， branch为分支名
@@ -65,7 +67,9 @@ Content-Type: application/json
                 "type": "blob"
             }
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 
@@ -83,6 +87,8 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "content": "# -*- coding:utf-8 -*-\nfrom django.shortcuts import render\n"
+    "content": "# -*- coding:utf-8 -*-\nfrom django.shortcuts import render\n",
+    "status": true,
+    "message": ""
 }
 ```
