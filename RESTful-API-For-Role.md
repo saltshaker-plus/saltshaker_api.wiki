@@ -17,7 +17,9 @@ Content-Type: application/json
         "name": "超级管理员",
         "description": "所有权限",
         "tag": 0
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取角色列表
@@ -49,7 +51,9 @@ Content-Type: application/json
                 "tag": 1
             }
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 
