@@ -18,7 +18,9 @@ Content-Type: application/json
         "group_id": [],
         "minion_id": "10.11.1.10",
         "product_id": "p-b4aaef1e322611e8ab56000c298454d8"
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取指定产品的主机列表
@@ -52,7 +54,9 @@ Content-Type: application/json
                 "product_id": "p-b4aaef1e322611e8ab56000c298454d8"
             }
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 
