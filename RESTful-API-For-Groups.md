@@ -17,7 +17,9 @@ Content-Type: application/json
         "name": "test",
         "product_id": "p-bbfc8b5221d611e894b0000c298454d8",
         "description": ""
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取指定产品的组列表
@@ -43,7 +45,9 @@ Content-Type: application/json
                 "description": ""
             }
         ]
-    }
+    },
+    "status": true,
+    "message": ""
 }
 ```
 
