@@ -37,7 +37,7 @@ Content-Type: application/json
 ```
 Request
 POST /saltshaker/api/v1.0/execute/sls?product_id=p-4bc4a5b83bd011e8aa0e000c298454d8
-
+# 采用同步的获取方式
 ```
 ```
 POST Body
@@ -66,7 +66,7 @@ Content-Type: application/json
                         "pid": 11381,
                         "retcode": 0,
                         "stderr": "",
-                        "stdout": " 19:59:46 up 126 days,  8:57,  1 user,  load average: 0.00, 0.01, 0.05\nUSER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT\nyongpeng pts/0    10.55.21.253     16:24    1:40m  0.18s  0.00s sshd: yongpeng1 [priv]"
+                        "stdout": " 19:59:46 up 126 days,  8:57,  1 user,  load average: 0.00, 0.01, 0.05\nUSER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT\ntest pts/0    10.55.21.253     16:24    1:40m  0.18s  0.00s sshd: test [priv]"
                     },
                     "__id__": "Start"
                 }
@@ -83,7 +83,7 @@ Content-Type: application/json
                         "pid": 2322,
                         "retcode": 0,
                         "stderr": "",
-                        "stdout": " 19:59:47 up 126 days,  8:49,  1 user,  load average: 0.01, 0.02, 0.05\nUSER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT\nyongpeng pts/0    10.55.21.253     17:31    9:23   0.35s  0.00s sshd: yongpeng1 [priv]"
+                        "stdout": " 19:59:47 up 126 days,  8:49,  1 user,  load average: 0.01, 0.02, 0.05\nUSER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT\ntest pts/0    10.55.21.253     17:31    9:23   0.35s  0.00s sshd: test [priv]"
                     },
                     "__id__": "Start"
                 }
