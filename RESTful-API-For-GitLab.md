@@ -1,8 +1,8 @@
-###### 获取指定产品GitLab项目分支
+###### 获取指定产品GitLab项目分支 项目类型（state_project， pillar_project）
 
 ```
 Request
-GET /saltshaker/api/v1.0/gitlab/branch?product_id=p-b4aaef1e322611e8ab56000c298454d8
+GET /saltshaker/api/v1.0/gitlab/branch?product_id=p-b4aaef1e322611e8ab56000c298454d8&project_type=state_project
 
 ```
 
@@ -26,7 +26,7 @@ Content-Type: application/json
 
 ```
 Request
-GET /saltshaker/api/v1.0/gitlab/file?product_id=p-b4aaef1e322611e8ab56000c298454d8&path=vip&branch=master
+GET /saltshaker/api/v1.0/gitlab/file?product_id=p-b4aaef1e322611e8ab56000c298454d8&path=vip&branch=master&project_type=state_project
 
 ```
 
@@ -78,7 +78,7 @@ Content-Type: application/json
 
 ```
 Request
-GET /saltshaker/api/v1.0/gitlab/content?product_id=p-b4aaef1e322611e8ab56000c298454d8&path=common/views.py&branch=master
+GET /saltshaker/api/v1.0/gitlab/content?product_id=p-b4aaef1e322611e8ab56000c298454d8&path=common/views.py&branch=master&project_type=pillar_project
 
 ```
 ```
