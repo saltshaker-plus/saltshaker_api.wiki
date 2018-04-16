@@ -12,7 +12,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "groups": {
+    "data": {
         "id": "g-5a461050290a11e8a7e3000c298454d8",
         "name": "test",
         "product_id": "p-bbfc8b5221d611e894b0000c298454d8",
@@ -36,16 +36,14 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "groups": {
-        "groups": [
-            {
-                "id": "g-60e2f3f22b1b11e886cb000c298454d8",
-                "name": "test01",
-                "product_id": "p-bbfc8b5221d611e894b0000c298454d8",
-                "description": ""
-            }
-        ]
-    },
+   "data": [
+        {
+            "id": "g-60e2f3f22b1b11e886cb000c298454d8",
+            "name": "test01",
+            "product_id": "p-bbfc8b5221d611e894b0000c298454d8",
+            "description": ""
+        }
+    ],
     "status": true,
     "message": ""
 }
