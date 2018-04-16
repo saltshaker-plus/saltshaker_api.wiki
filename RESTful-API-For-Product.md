@@ -38,7 +38,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-        "data": [
+    "data": [
             {
                 "id": "p-b4aaef1e322611e8ab56000c298454d8",
                 "name": "test",
