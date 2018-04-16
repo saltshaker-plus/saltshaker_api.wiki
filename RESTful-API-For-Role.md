@@ -12,11 +12,11 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "role": {
-        "id": "r-4f24769c28c611e8a7e3000c298454d8",
+    "data": {
+        "id": "r-9e3be2ca318f11e8ab56000c298454d8",
+        "tag": 0,
         "name": "超级管理员",
-        "description": "所有权限",
-        "tag": 0
+        "description": "所有权限"
     },
     "status": true,
     "message": ""
@@ -36,22 +36,38 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "roles": {
-        "role": [
-            {
-                "id": "r-4f24769c28c611e8a7e3000c298454d8",
-                "name": "超级管理员",
-                "description": "所有权限",
-                "tag": 0
-            },
-            {
-                "id": "r-3d13ab3028cb11e8a7e3000c298454d8",
-                "name": "产品线管理员",
-                "description": "管理产品线",
-                "tag": 1
-            }
-        ]
-    },
+    "data": [
+        {
+            "id": "r-9e3be2ca318f11e8ab56000c298454d8",
+            "tag": 0,
+            "name": "超级管理员",
+            "description": "所有权限"
+        },
+        {
+            "id": "r-35d85a1a333311e8aa5f000c298454d8",
+            "tag": 1,
+            "name": "普通用户",
+            "description": "默认普通用户"
+        },
+        {
+            "id": "r-35d85a1b333311e8aa5f000c298454d8",
+            "tag": 2,
+            "name": "产品管理员",
+            "description": "管理产品权限"
+        },
+        {
+            "id": "r-35d85a1c333311e8aa5f000c298454d8",
+            "tag": 3,
+            "name": "用户管理员",
+            "description": "管理用户权限"
+        },
+        {
+            "id": "r-35d85a1d333311e8aa5f000c298454d8",
+            "tag": 4,
+            "name": "访问控制管理员",
+            "description": "管理访问控制列权限"
+        }
+    ],
     "status": true,
     "message": ""
 }
