@@ -12,7 +12,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "user": {
+    "data": {
         "id": "u-3d48618a283111e8a7e3000c298454d8",
         "acl": [
             "a-977a2b3a2b2d11e886cb000c298454d8"
@@ -46,9 +46,8 @@ Response
 HTTP/1.1 200 OK
 Content-Type: application/json
 
-{
-    "users": {
-        "user": [
+   {
+        "data": [
             {
                 "id": "u-3d48618a283111e8a7e3000c298454d8",
                 "acl": [
@@ -84,11 +83,10 @@ Content-Type: application/json
                 ],
                 "username": "admin"
             }
-        ]
-    },
-    "status": true,
-    "message": ""
-}
+        ],
+        "status": true,
+        "message": ""
+   }
 ```
 
 ###### 添加用户
