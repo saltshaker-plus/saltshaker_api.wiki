@@ -23,11 +23,11 @@ Content-Type: application/json
     "message": ""
 }
 ```
-###### 获取ACL列表
+###### 获取指定产品线ACL列表
 
 ```
 Request
-GET /saltshaker/api/v1.0/role
+GET /saltshaker/api/v1.0/acl?product_id=p-4bc4a5b83bd011e8aa0e000c298454d8
 
 ```
 
@@ -73,7 +73,8 @@ POST Body
 	"name":"denger",
 	"allow": "*",
 	"deny":"",
-	"description":"任何命名"
+	"description":"任何命名",
+        "product_id":"p-4bc4a5b83bd011e8aa0e000c298454d8"
 }
 ```
 
