@@ -12,7 +12,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "product": {
+    "data": {
         "id": "p-ac5c74c821d611e894b0000c298454d8",
         "name": "test",
         "description": "test",
@@ -38,8 +38,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "products": {
-        "product": [
+        "data": [
             {
                 "id": "p-b4aaef1e322611e8ab56000c298454d8",
                 "name": "test",
@@ -75,7 +74,6 @@ Content-Type: application/json
                 "salt_master_password": "saltshaker"
             }
         ]
-    },
     "status": true,
     "message": ""
 }
@@ -91,23 +89,22 @@ POST /saltshaker/api/v1.0/product
 ```
 POST Body
 {
-    "product": {
-        "id": "p-b4aaef1e322611e8ab56000c298454d8",
-        "name": "test",
-        "email": "",
-        "project": "test",
-        "password": "",
-        "gitlab_url": "http://test.com.cn",
-        "api_version": "3",
-        "description": "test",
-        "oauth_token": "",
-        "http_password": "",
-        "http_username": "",
-        "private_token": "oKi5YVj5H9i6ttivsy_H",
-        "salt_master_url": "http://127.0.0.1:8000",
-        "salt_master_user": "saltapi",
-        "salt_master_password": "saltapi"
-    }
+    "name": "test",
+    "description": "test",
+    "salt_master_url": "http://127.0.0.1:8000",
+    "salt_master_user": "saltapi",
+    "salt_master_password": "saltapi",
+    "gitlab_url": "http://test.com.cn",
+    "private_token": "oKi5YVj5rr1Ji6ivsy_H",
+    "http_password": "",
+    "oauth_token": "",
+    "email": "",
+    "password": "",
+    "http_username": "",
+    "http_password": "",
+    "project":"test",
+    "api_version":3
+    
 }
 ```
 
