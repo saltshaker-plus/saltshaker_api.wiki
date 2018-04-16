@@ -12,7 +12,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "host": {
+    "data": {
         "id": "h-dcf2af4c389411e881ef000c298454d8",
         "tag": "",
         "group_id": [],
@@ -37,24 +37,22 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "hosts": {
-        "host": [
-            {
-                "id": "h-dcf2af4c389411e881ef000c298454d8",
-                "tag": "",
-                "group_id": [],
-                "minion_id": "10.11.1.10",
-                "product_id": "p-b4aaef1e322611e8ab56000c298454d8"
-            },
-            {
-                "id": "h-dcf2af4d389411e881ef000c298454d8",
-                "tag": "",
-                "group_id": [],
-                "minion_id": "119.45.44.44",
-                "product_id": "p-b4aaef1e322611e8ab56000c298454d8"
-            }
-        ]
-    },
+   "data": [
+       {
+            "id": "h-dcf2af4c389411e881ef000c298454d8",
+            "tag": "",
+            "group_id": [],
+            "minion_id": "10.11.1.10",
+            "product_id": "p-b4aaef1e322611e8ab56000c298454d8"
+        },
+        {
+            "id": "h-dcf2af4d389411e881ef000c298454d8",
+            "tag": "",
+            "group_id": [],
+            "minion_id": "119.45.44.44",
+            "product_id": "p-b4aaef1e322611e8ab56000c298454d8"
+        }
+    ],
     "status": true,
     "message": ""
 }
