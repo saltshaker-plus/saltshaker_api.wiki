@@ -12,32 +12,54 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "20180321161745133131": {
-        "Function": "grains.item",
-        "Target": "echo",
-        "Target-type": "glob",
-        "Arguments": [
-            "echo"
-        ],
-        "StartTime": "2018, Mar 21 16:17:45.133131",
-        "User": "saltapi"
-    },
-    "20180321162652460314": {
-        "Function": "grains.items",
-        "Target": "echo",
-        "Target-type": "glob",
-        "Arguments": [],
-        "StartTime": "2018, Mar 21 16:26:52.460314",
-        "User": "saltapi"
-    },
-    "20180321161549727190": {
-        "Function": "grains.items",
-        "Target": "echo",
-        "Target-type": "glob",
-        "Arguments": [],
-        "StartTime": "2018, Mar 21 16:15:49.727190",
-        "User": "saltapi"
-    }
+    "data": [
+        {
+            "id": "10.10.10.10",
+            "cmd": "_return",
+            "fun": "cmd.run",
+            "jid": "20180418202055060383",
+            "_stamp": "2018-04-18T12:20:55.099029",
+            "return": " 20:20:55 up 135 days,  9:10,  1 user,  load average: 0.00, 0.03, 0.07",
+            "retcode": 0,
+            "success": "true",
+            "fun_args": [
+                "uptime"
+            ],
+            "product_id": "p-4bc4a5b83bd011e8aa0e000c298454d8"
+        },
+        {
+            "id": "10.10.10.11",
+            "cmd": "_return",
+            "fun": "cmd.run",
+            "jid": "20180418202055060383",
+            "_stamp": "2018-04-18T12:20:55.096757",
+            "return": " 20:20:55 up 135 days,  9:18,  0 users,  load average: 0.00, 0.01, 0.05",
+            "retcode": 0,
+            "success": "true",
+            "fun_args": [
+                "uptime"
+            ],
+            "product_id": "p-4bc4a5b83bd011e8aa0e000c298454d8"
+        },
+        {
+            "arg": [
+                "uptime"
+            ],
+            "fun": "cmd.run",
+            "jid": "20180418202055060383",
+            "tgt": "10.55.30.22,10.55.30.23",
+            "user": "saltapi",
+            "_stamp": "2018-04-18T12:20:55.061305",
+            "minions": [
+                "10.10.10.10",
+                "10.10.10.11"
+            ],
+            "tgt_type": "list",
+            "product_id": "p-4bc4a5b83bd011e8aa0e000c298454d8"
+        }
+    ],
+    "status": true,
+    "message": ""
 }
 ```
 ###### 获取指定Job的信息
@@ -72,31 +94,44 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "20180322175136197252": {
-        "Function": "cmd.run",
-        "Returned": [],
-        "Target-type": "glob",
-        "Running": [
-            {
-                "echo": 68610
-            }
-        ],
-        "User": "root",
-        "StartTime": "2018, Mar 22 17:51:36.197252",
-        "Arguments": [
-            "ping www.baidu.com"
-        ],
-        "Target": "echo"
-    }
+    "data": [
+        {
+            "Function": "cmd.run",
+            "Returned": [],
+            "Target-type": "glob",
+            "Running": [
+                {
+                    "10.10.10.10": 14332
+                },
+                {
+                    "10.10.10.11": 22167
+                }
+            ],
+            "User": "root",
+            "StartTime": "2018, Apr 18 20:22:29.433631",
+            "Arguments": [
+                "ping www.baidu.com"
+            ],
+            "Target": "*",
+            "Jid": "20180418202229433631"
+        }
+    ],
+    "status": true,
+    "message": ""
 }
 ```
 ###### 杀死激活的Job
 
 ```
 Request
-DELETE /saltshaker/api/v1.0/job/manager?action=kill&jid=20180322183450546428&product_id=p-c5008b0421d611e894b0000c298454d8
+POST /saltshaker/api/v1.0/job/manager?action=kill&jid=20180322183450546428&product_id=p-c5008b0421d611e894b0000c298454d8
 ```
-
+```
+POST Body 
+{
+   "minion_id": ["10.10.10.10"]
+}
+```
 ```
 Response
 HTTP/1.1 200 OK
@@ -104,6 +139,6 @@ Content-Type: application/json
 
 {
     "status": true,
-    "message": "echo:\n    Signal 9 sent to job 20180322183450546428 at pid 83218\n"
+    "message": ""
 }
 ```
