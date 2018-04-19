@@ -24,7 +24,7 @@ Content-Type: application/json
 
 ```
 Request
-GET /saltshaker/api/v1.0/minions/keys?product_id=p-c5008b0421d611e894b0000c298454d8
+GET /saltshaker/api/v1.0/minions/key?product_id=p-c5008b0421d611e894b0000c298454d8
 
 ```
 
@@ -34,15 +34,15 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "minions_pre": [],
-    "minions_rejected": [],
-    "minions_denied": [],
-    "local": [
-        "master.pem",
-        "master.pub"
-    ],
-    "minions": [
-        "echo"
+    "data": [
+        {
+            "minions_status": "Accepted",
+            "minions_id": "10.10.10.10"
+        },
+        {
+            "minions_status": "Accepted",
+            "minions_id": "10.10.10.11"
+        }
     ],
     "status": true,
     "message": ""
