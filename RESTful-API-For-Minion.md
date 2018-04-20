@@ -12,9 +12,15 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "down": [],
-    "up": [
-        "echo"
+    "data": [
+        {
+            "status": "up",
+            "minions_id": "10.10.10.10"
+        },
+        {
+            "status": "up",
+            "minions_id": "10.10.10.11"
+        }
     ],
     "status": true,
     "message": ""
