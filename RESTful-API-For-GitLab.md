@@ -12,12 +12,10 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "branchs": {
-        "branch": [
-            "dev",
-            "master"
-        ]
-    },
+    "data": [
+        "dev",
+        "master"
+    ],
     "status": true,
     "message": ""
 }
@@ -36,38 +34,64 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "files": {
-        "file": [
-            {
-                "name": "migrations",
-                "type": "tree"
-            },
-            {
-                "name": "__init__.py",
-                "type": "blob"
-            },
-            {
-                "name": "admin.py",
-                "type": "blob"
-            },
-            {
-                "name": "models.py",
-                "type": "blob"
-            },
-            {
-                "name": "tests.py",
-                "type": "blob"
-            },
-            {
-                "name": "urls.py",
-                "type": "blob"
-            },
-            {
-                "name": "views.py",
-                "type": "blob"
-            }
-        ]
-    },
+    "data": [
+        {
+            "title": "root/salt_sls",
+            "expand": true,
+            "children": [
+                {
+                    "title": "a",
+                    "type": "tree",
+                    "expand": false,
+                    "children": [
+                        {
+                            "title": "test"
+                        }
+                    ]
+                },
+                {
+                    "title": "p",
+                    "type": "tree",
+                    "expand": false,
+                    "children": [
+                        {
+                            "title": "test"
+                        }
+                    ]
+                },
+                {
+                    "title": "README.md",
+                    "type": "blob",
+                    "expand": true,
+                    "path": "/README.md"
+                },
+                {
+                    "title": "git_test.sls",
+                    "type": "blob",
+                    "expand": true,
+                    "path": "/git_test.sls"
+                },
+                {
+                    "title": "p_test.sls",
+                    "type": "blob",
+                    "expand": true,
+                    "path": "/p_test.sls"
+                },
+                {
+                    "title": "test.sls",
+                    "type": "blob",
+                    "expand": true,
+                    "path": "/test.sls"
+                },
+                {
+                    "title": "top.sls",
+                    "type": "blob",
+                    "expand": true,
+                    "path": "/top.sls"
+                }
+            ]
+        }
+    ],
     "status": true,
     "message": ""
 }
@@ -87,7 +111,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "content": "# -*- coding:utf-8 -*-\nfrom django.shortcuts import render\n",
+    "data": "# -*- coding:utf-8 -*-\nfrom django.shortcuts import render\n",
     "status": true,
     "message": ""
 }
