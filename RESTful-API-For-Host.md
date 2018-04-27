@@ -15,7 +15,10 @@ Content-Type: application/json
     "data": {
         "id": "h-dcf2af4c389411e881ef000c298454d8",
         "tag": "",
-        "group_id": [],
+        "groups": [
+            "group01",
+            "group03"
+        ],
         "minion_id": "10.11.1.10",
         "product_id": "p-b4aaef1e322611e8ab56000c298454d8"
     },
@@ -112,7 +115,6 @@ PUT /saltshaker/api/v1.0/groups/g-42fcb22e28fa11e8a7e3000c298454d8
 PUT Body
 {
     "tag": "error",
-    "group_id": ["g-142120c8323411e8ab56000c298454d8","g-191b9cc0323411e8ab56000c298454d8"],
     "product_id":"p-b4aaef1e322611e8ab56000c298454d8"，
     "minion_id":"10.10.10.1"
 }
