@@ -18,16 +18,17 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "result": {
-        "10.10.10.22": " 19:44:53 up 126 days,  8:42,  1 user,  load average: 0.00, 0.01, 0.05",
-        "10.10.10.23": " 19:44:53 up 126 days,  8:34,  1 user,  load average: 0.01, 0.02, 0.05"
+    "data": {
+        "result": {
+            "10.10.10.22": " 16:25:44 up 145 days,  5:23,  1 user,  load average: 0.00, 0.01, 0.05\nUSER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT\nrrrrr pts/0    10.55.21.253     14:36    1:22m  0.11s  0.00s sshd: rrrr [priv]",
+            "10.10.10.23": " 16:25:44 up 145 days,  5:15,  0 users,  load average: 0.06, 0.05, 0.05\nUSER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT"
+        },
+        "command": "w",
+        "total": "2",
+        "succeed": "2",
+        "failure": "0",
+        "failure_minion": ""
     },
-    "command": "Command: uptime",
-    "line": "##################################################",
-    "minion_count": "Total: 2",
-    "cmd_succeed": "Succeed: 2",
-    "cmd_failure": "Failure: 0",
-    "failure_minion": "Failure_Minion: ",
     "status": true,
     "message": ""
 }
