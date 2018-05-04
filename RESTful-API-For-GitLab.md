@@ -116,3 +116,32 @@ Content-Type: application/json
     "message": ""
 }
 ```
+###### 修改增加删除指定产品GitLab项目文件 path为文件路径如： a/b/c.py ， branch为分支名，action 为操作类型 create, delete, move, update
+
+
+```
+Request
+POST /saltshaker/api/v1.0/gitlab/commit?product_id=p-4bc4a5b83bd011e8aa0e000c298454d8
+
+```
+```
+POST Body
+{
+	"project_type": "pillar_project",
+	"path": "top.sls",
+	"branch": "master",
+	"action": "update",
+	"content":"base:\n  '*':\n    - common\n    - test\n"
+}
+
+```
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "status": true,
+    "message": ""
+}
+```
