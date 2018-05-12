@@ -1,8 +1,8 @@
 权限矩阵
-<table>
+<table class="table table-bordered table-striped">
         <tr>
-            <th bgcolor=orange></th>
-            <th><font color=#0099ff size=6 face="黑体">Minion</font></th>
+            <th></th>
+            <th>Minion</th>
             <th>Job</th>
             <th>主机</th>
             <th>分组</th>
