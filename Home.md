@@ -1,1 +1,51 @@
-Welcome to the saltshaker_api wiki!
+权限矩阵
+<table>
+        <tr>
+            <th></th>
+            <th>Minion</th>
+            <th>Job</th>
+            <th>主机</th>
+            <th>分组</th>
+            <th>SLS</th>
+            <th>Shell命令</th>
+            <th>Module命令</th>
+            <th>State</th>
+            <th>产品线</th>
+            <th>ACL</th>
+            <th>用户</th>
+            <th>角色</th>
+            <th>Token</th>
+            <th>操作日志</th>
+            <th>系统工具</th>
+        </tr>
+        <tr>
+            <th>超级管理员</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+        </tr>
+        <tr>
+            <th>产品线管理员</th>
+            <th>/dev/stdout</th>
+            <th>1</th>
+            <th>标准输出</th>
+        </tr>
+        <tr>
+            <th>普通用户</th>
+            <th>/dev/stderr</th>
+            <th>2</th>
+            <th>标准错误输出</th>
+        </tr>
+</table>
