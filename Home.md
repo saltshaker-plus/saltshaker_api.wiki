@@ -38,14 +38,38 @@
         </tr>
         <tr>
             <th>产品线管理员</th>
-            <th>/dev/stdout</th>
-            <th>1</th>
-            <th>标准输出</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
         </tr>
         <tr>
             <th>普通用户</th>
-            <th>/dev/stderr</th>
-            <th>2</th>
-            <th>标准错误输出</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
+            <th>√</th>
         </tr>
 </table>
