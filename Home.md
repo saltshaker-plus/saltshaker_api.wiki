@@ -56,20 +56,20 @@
         </tr>
         <tr>
             <th>普通用户</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
+            <th>×</th>
         </tr>
 </table>
