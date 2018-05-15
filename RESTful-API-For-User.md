@@ -13,21 +13,23 @@ Content-Type: application/json
 
 {
     "data": {
-        "id": "u-3d48618a283111e8a7e3000c298454d8",
-        "acl": [
-            "a-977a2b3a2b2d11e886cb000c298454d8"
-        ],
+        "id": "u-d74e5e0c44f011e89fa5000c298454d8",
+        "acl": [],
         "role": [
-            "r-4f24769c28c611e8a7e3000c298454d8"
+            "r-9e3be2ca318f11e8ab56000c298454d8"
         ],
         "groups": [
-            "g-60e2f3f22b1b11e886cb000c298454d8",
-            "g-60e2f3f22b1b11e886cb000c298454d8"
+            "g-2b001f4e423111e89ff9000c298454d8",
+            "g-25ba977e49ae11e89eb0000c298454d8",
+            "g-fe0a5f5a4abd11e88d9d000c298454d8",
+            "g-057fd4224abe11e88d9d000c298454d8",
+            "g-0b19039a4abe11e88d9d000c298454d8"
         ],
         "product": [
-            "p-bbfc8b5221d611e894b0000c298454d8"
+            "p-4bc4a5b83bd011e8aa0e000c298454d8",
+            "p-b4fbeca83f9f11e89556000c298454d8"
         ],
-        "username": "salt"
+        "username": "admin"
     },
     "status": true,
     "message": ""
@@ -108,8 +110,8 @@ POST /saltshaker/api/v1.0/user
 ```
 POST Body
 {
-	"username": "salt1",
-	"password": "salt"
+     "username": "salt1",
+     "password": "salt"
 }
 ```
 
@@ -179,9 +181,9 @@ POST /saltshaker/api/v1.0/user/register
 ```
 PUT Body
 {
-    "mail":"test03@test.com",
+    "mail": "test03@test.com",
  "password":"aSaD4p1/OdEHCuPMO33NqwsHbbdUyMZc9Mj3WgwDT+GDVOxToYTnPstCpR4XHTjpNGrSmBKFJaw1fx+GUI3Pa18wJIzV+68h90ayILjJ9pb1HWjNL+uh6hx4CZnIkdkitl0ZFWvbXDDZi9CAk4Z64WeD5T3Kt7+DWwUoU1SwHfQ=",
-   "username":"test03"
+   "username": "test03"
 }
 ```
 ```
