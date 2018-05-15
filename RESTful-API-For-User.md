@@ -158,7 +158,8 @@ PUT Body
        "groups": ["g-142120c8323411e8ab56000c298454d8","g-191b9cc0323411e8ab56000c298454d8"],
        "product": [],
        "username": "admin",
-       "password": ""
+       "password": ""，
+       "mail": "test@sina.cn"
 }
 ```
 ```
@@ -182,9 +183,26 @@ POST /saltshaker/api/v1.0/user/register
 PUT Body
 {
     "mail": "test03@test.com",
- "password":"aSaD4p1/OdEHCuPMO33NqwsHbbdUyMZc9Mj3WgwDT+GDVOxToYTnPstCpR4XHTjpNGrSmBKFJaw1fx+GUI3Pa18wJIzV+68h90ayILjJ9pb1HWjNL+uh6hx4CZnIkdkitl0ZFWvbXDDZi9CAk4Z64WeD5T3Kt7+DWwUoU1SwHfQ=",
-   "username": "test03"
+    "password": "aSaD4p1/OdEHCuPMO33NqwsHbbdUyMZc9Mj3WgwDT+GDVOxToYTnPstCpR4XHTjpNGrSmBKFJaw1fx+GUI3Pa18wJIzV+68h90ayIL",
+    "username": "test03"
 }
+```
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "status": true,
+    "message": ""
+}
+```
+###### 重置用户密码 会通过注册时的邮箱发送到对应邮箱中
+
+```
+Request
+GET /saltshaker/api/v1.0/user/reset/u-a092de10577911e8a07b000c298454d8
+
 ```
 ```
 Response
