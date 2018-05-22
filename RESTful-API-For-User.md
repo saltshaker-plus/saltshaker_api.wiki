@@ -180,7 +180,7 @@ POST /saltshaker/api/v1.0/user/register
 
 ```
 ```
-PUT Body
+POST Body
 {
     "mail": "test03@test.com",
     "password": "aSaD4p1/OdEHCuPMO33NqwsHbbdUyMZc9Mj3WgwDT+GDVOxToYTnPstCpR4XHTjpNGrSmBKFJaw1fx+GUI3Pa18wJIzV+68h90ayIL",
@@ -203,6 +203,54 @@ Content-Type: application/json
 Request
 GET /saltshaker/api/v1.0/user/reset/u-a092de10577911e8a07b000c298454d8
 
+```
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "status": true,
+    "message": ""
+}
+```
+###### 用户自己修改密码
+
+```
+Request
+POST /saltshaker/api/v1.0/user/reset/owner/u-a092de10577911e8a07b000c298454d8
+
+```
+```
+POST Body
+{
+    "old_password":"aSaD4p1/OdEHCuPMO33NqwsHbbdUyMZc9Mj3WgwDT+GDVOxToYTnPstCpR4XHTjpNGrSmBKFJaw1fx+GUI3PL",
+    "new_password":"aSaD4p1/OdEHCuPMO33NqwsHbbdUyMZc9Mj3WgwDT+GDVOxToYTnPstCpR4XHTjpNGrSmBKFJaw1fx+GUI3PL",
+}
+```
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "status": true,
+    "message": ""
+}
+```
+###### 用户自己修改邮箱用户名信息
+
+```
+Request
+PUT /saltshaker/api/v1.0/user/change/u-a092de10577911e8a07b000c298454d8
+
+```
+```
+PUT Body
+{
+    "username":"admin",
+    "mail":"xxx@xxx.com",
+}
 ```
 ```
 Response
