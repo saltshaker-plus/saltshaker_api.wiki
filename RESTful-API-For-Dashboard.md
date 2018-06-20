@@ -49,3 +49,76 @@ Content-Type: application/json
     "message": ""
 }
 ```
+###### 获取指定产品Dashboard minion
+
+```
+Request
+GET /saltshaker/api/v1.0/dashboard/minion?product_id=p-4bc4a5b83bd011e8aa0e000c298454d8
+
+```
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "data": {
+        "title": [
+            "Accepted",
+            "Up",
+            "Down",
+            "Rejected",
+            "Unaccepted"
+        ],
+        "series": [
+            {
+                "value": 2,
+                "name": "Accepted",
+                "itemStyle": {
+                    "normal": {
+                        "color": "#f0e334"
+                    }
+                }
+            },
+            {
+                "value": 2,
+                "name": "Up",
+                "itemStyle": {
+                    "normal": {
+                        "color": "#64d572"
+                    }
+                }
+            },
+            {
+                "value": 0,
+                "name": "Down",
+                "itemStyle": {
+                    "normal": {
+                        "color": "#f25e43"
+                    }
+                }
+            },
+            {
+                "value": 0,
+                "name": "Rejected",
+                "itemStyle": {
+                    "normal": {
+                        "color": "#ffd572"
+                    }
+                }
+            },
+            {
+                "value": 0,
+                "name": "Unaccepted",
+                "itemStyle": {
+                    "normal": {
+                        "color": "#2d8cf0"
+                    }
+                }
+            }
+        ]
+    },
+    "status": true,
+    "message": ""
+}
+```
