@@ -27,3 +27,25 @@ Content-Type: application/json
     "message": ""
 }
 ```
+###### 获取指定产品Dashboard Title
+
+```
+Request
+GET /saltshaker/api/v1.0/dashboard/title?product_id=p-4bc4a5b83bd011e8aa0e000c298454d8
+
+```
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "data": {
+        "minion": 2,
+        "job": 5,
+        "event": 1357
+    },
+    "status": true,
+    "message": ""
+}
+```
