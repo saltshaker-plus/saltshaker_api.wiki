@@ -153,6 +153,24 @@ Content-Type: application/json
     "message": ""
 }
 ```
+###### 删除指定产品线Period
+
+```
+Request
+DELETE /saltshaker/api/v1.0/period/t-0f00b3cc7a7011e8ba85000c298454d8
+```
+
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "status": true,
+    "message": ""
+}
+```
+```
 ###### 重开指定产品线Period
 
 ```
