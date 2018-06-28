@@ -157,7 +157,7 @@ Content-Type: application/json
 
 ```
 Request
-GET /saltshaker/api/v1.0/period/reopen/t-2b2cb4387a7511e8ba85000c298454d8?product_id=p-4bc4a5b83bd011e8aa0e000c29
+PUT /saltshaker/api/v1.0/period/reopen/t-2b2cb4387a7511e8ba85000c298454d8?product_id=p-4bc4a5b83bd011e8aa0e000c29
 ```
 
 ```
