@@ -1,75 +1,8 @@
-权限矩阵
-<table class="table table-bordered table-striped">
-        <tr>
-            <th></th>
-            <th>Minion</th>
-            <th>Job</th>
-            <th>主机</th>
-            <th>分组</th>
-            <th>SLS</th>
-            <th>Shell命令</th>
-            <th>Module命令</th>
-            <th>State</th>
-            <th>产品线</th>
-            <th>ACL</th>
-            <th>用户</th>
-            <th>角色</th>
-            <th>Token</th>
-            <th>操作日志</th>
-            <th>系统工具</th>
-        </tr>
-        <tr>
-            <th>超级管理员</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-        </tr>
-        <tr>
-            <th>产品线管理员</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-            <th>√</th>
-        </tr>
-        <tr>
-            <th>普通用户</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-            <th>×</th>
-        </tr>
-</table>
+## 权限矩阵
+
+
+用户\权限         |Minion        | Job    | 主机    |分组   |SLS   |Shell    |State|产品线|ACL |用户 |角色|操作日志|系统工具
+------------------|-----------:|---------:|-------:|------:|-----:|--------:|---:|-----:|---:|----:|---:|-----:|-------:
+超级管理员         | √         |  √       |  √      |√      |√     |√        |√   |√     |√   |√    |√   |√     |√
+产品线管理员       | √         |  √       |  √      |√      |√     |√        |√   |√     |√   |√    |×   |√     |×
+普通用户           | √         | √        |  √      |×      |√     |√        |√   |×     |×   |×    |×   |×     |×
