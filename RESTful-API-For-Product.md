@@ -174,3 +174,22 @@ Content-Type: application/json
     "message": ""
 }
 ```
+###### 检查salt api 及gitlab api的可用性
+
+```
+Request
+GET /saltshaker/api/v1.0/product/check/{salt_api|gitlab_api}
+
+```
+
+```
+Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "data": {},
+    "status": true,
+    "message": ""
+}
+```
